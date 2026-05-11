@@ -1,0 +1,20 @@
+Video: t_v004_converted.avi, file: D:\IVSS-Project\media\videos\anonymous\0fee2fda-d4e8-4c60-baf4-df92d518539d.avi
+Existing detections: 0
+Branch: No existing detections - analyzing video
+Video path: D:\IVSS-Project\media\videos\anonymous\0fee2fda-d4e8-4c60-baf4-df92d518539d.avi
+VideoCapture opened: True
+Total frames: 326, middle frame: 163
+Frame read successful: True
+Frame extracted successfully, proceeding with analysis
+Initializing ML components...
+ML components initialized successfully
+Frame resized for processing
+Running autoencoder prediction...
+Autoencoder prediction: is_anomaly=True, confidence=0.95
+Running YOLO detection...
+YOLO detections: 0
+Running fusion logic...
+Fusion result: {'alert': False, 'anomaly_type': 'normal', 'confidence': 0.0, 'description': 'No activity detected, normal scene', 'normal_behavior': True, 'notes': 'Classified as normal with 0.00 confidence'}
+Final classification: normal, confidence: 0.0
+Creating detection record...
+Detection created with ID: 80c39886-88b6-4e83-9fdd-ceb1241dfb4b

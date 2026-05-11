@@ -1,0 +1,6 @@
+Video: t_v004_converted.avi, file: D:\IVSS-Project\media\videos\anonymous\0fee2fda-d4e8-4c60-baf4-df92d518539d.avi
+Video file exists
+Existing detections: 0
+Created VideoProcessor
+Classification method completed successfully
+Detections after classification: 0

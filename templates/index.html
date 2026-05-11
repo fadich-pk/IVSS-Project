@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IVSS - Intelligent Video Surveillance System</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/static/styles/global.css">
+    <link rel="stylesheet" href="/static/styles/home.css">
+    <link rel="stylesheet" href="/static/styles/library.css">
+    <link rel="stylesheet" href="/static/styles/surveillance.css">
+    <link rel="stylesheet" href="/static/styles/detection.css">
+    <link rel="stylesheet" href="/static/styles/help.css">
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="/" data-page="home">IVSS</a>
+            </div>
+            <div class="nav-menu">
+                <ul class="nav-links">
+                    <li><a href="/" data-page="home">Home</a></li>
+                    <li><a href="/library" data-page="library">Video Library</a></li>
+                    <li><a href="/surveillance" data-page="surveillance">Surveillance</a></li>
+                    <li><a href="/detection" data-page="detection">Detection</a></li>
+                    <li><a href="/help" data-page="help">Help</a></li>
+                </ul>
+                <div class="notification-icon" id="notificationIcon">
+                    <i class="fas fa-bell"></i>
+                    <span class="notification-badge" id="notificationBadge">0</span>
+                    <!-- Notification Dropdown -->
+                    <div class="notification-dropdown" id="notificationDropdown">
+                        <div class="dropdown-header">
+                            <h3>Notifications</h3>
+                            <button class="clear-all-btn" id="clearAllNotifications">Clear All</button>
+                        </div>
+                        <div class="dropdown-notifications" id="dropdownNotifications">
+                            <p class="no-notifications">No notifications</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <section class="page-section active" id="home-page">
+            <!-- Hero Section -->
+            <section class="hero">
+                <div class="hero-content">
+                    <h1>Intelligent Video Surveillance System</h1>
+                    <p>IVSS is an AI-powered surveillance system that automatically detects anomalies in both live and
+                        uploaded videos. Using machine learning models trained on real-world surveillance datasets, it
+                        identifies unusual activities like violence, and suspicious behavior without requiring
+                        constant human monitoring.</p>
+                    <p>The system processes video frames in real-time, flags potential threats, captures relevant
+                        frames, and stores them for review. This makes security monitoring more efficient, accurate, and
+                        responsive in various environments including public spaces, corporate buildings, and residential
+                        areas.</p>
+                    <div class="hero-buttons">
+                        <a href="/surveillance" class="btn btn-primary" id="startSurveillanceBtn">Start Surveillance</a>
+                        <a href="#features" class="btn btn-secondary">Learn More</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Team Section -->
+            <section class="team-section">
+                <h2>Project Team</h2>
+                <div class="team-cards">
+                    <div class="team-card">
+                        <div class="card-icon">
+                            <i class="fas fa-user-graduate"></i>
+                        </div>
+                        <h3>Muhammad Fahad</h3>
+                        <p>S22BARIN1MO1O59</p>
+                        <p class="role">Lead Developer</p>
+                    </div>
+                    <div class="team-card">
+                        <div class="card-icon">
+                            <i class="fas fa-user-graduate"></i>
+                        </div>
+                        <h3>Inzamam Ul Haq</h3>
+                        <p>S22BARIN1MO1O89</p>
+                        <p class="role">Co-Developer</p>
+                    </div>
+                    <div class="team-card">
+                        <div class="card-icon">
+                            <i class="fas fa-user-graduate"></i>
+                        </div>
+                        <h3>Ziaullah</h3>
+                        <p>S22BARIN1MO1O81</p>
+                        <p class="role">Co-Developer</p>
+                    </div>
+                    <div class="team-card supervisor">
+                        <div class="card-icon">
+                            <i class="fas fa-chalkboard-teacher"></i>
+                        </div>
+                        <h3>Mr. Haseeb Ali</h3>
+                        <p class="role">Supervisor</p>
+                        <p class="designation">Lecturer</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Features Section -->
+            <section class="features-section" id="features">
+                <h2>Key Features</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-video"></i>
+                        </div>
+                        <h3>Live Monitoring</h3>
+                        <p>Real-time anomaly detection using your device's camera with instant alerts.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-upload"></i>
+                        </div>
+                        <h3>Video Upload</h3>
+                        <p>Upload recorded videos for AI analysis to detect suspicious activities.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <h3>AI-Powered Analysis</h3>
+                        <p>Deep learning models trained on real-world surveillance datasets.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-bell"></i>
+                        </div>
+                        <h3>Instant Alerts</h3>
+                        <p>Get notified immediately when the system detects unusual behavior.</p>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <!-- Video Library Page -->
+        <section class="page-section" id="library-page">
+            <h1>Video Library</h1>
+            <p>Manage and browse all your uploaded videos.</p>
+
+            <!-- Library Toolbar -->
+            <div class="library-toolbar">
+                <div></div>
+                <div class="library-controls">
+                    <button class="btn btn-secondary" id="refreshLibrary">
+                        <i class="fas fa-sync-alt"></i> Refresh
+                    </button>
+                    <button class="btn btn-danger" id="deleteAllVideos">
+                        <i class="fas fa-trash-alt"></i> Delete All
+                    </button>
+                </div>
+            </div>
+
+            <!-- Library List -->
+            <div class="library-list" id="libraryList">
+                <p class="loading-message">Loading videos...</p>
+            </div>
+
+            <!-- Video Detail Modal -->
+            <div class="modal" id="videoDetailModal">
+                <div class="modal-content large">
+                    <div class="modal-header">
+                        <h2 id="videoDetailTitle">Video Details</h2>
+                        <span class="close-modal">&times;</span>
+                    </div>
+                    <div class="modal-body">
+                        <div class="video-detail-content">
+                            <div class="video-player-section">
+                                <video id="videoPlayer" controls>
+                                    Your browser does not support the video tag.
+                                </video>
+                            </div>
+                            
+                            <div class="video-info-section">
+                                <div class="info-row">
+                                    <label>Status:</label>
+                                    <span id="videoDetailStatus" class="status-badge"></span>
+                                </div>
+                                <div class="info-row">
+                                    <label>Upload Time:</label>
+                                    <span id="videoDetailUploadTime"></span>
+                                </div>
+                                <div class="info-row">
+                                    <label>Duration:</label>
+                                    <span id="videoDetailDuration"></span>
+                                </div>
+                                <div class="info-row">
+                                    <label>File Size:</label>
+                                    <span id="videoDetailFileSize"></span>
+                                </div>
+                                <div class="info-row">
+                                    <label>FPS:</label>
+                                    <span id="videoDetailFPS"></span>
+                                </div>
+                                <div class="info-row">
+                                    <label>Total Frames:</label>
+                                    <span id="videoDetailFrames"></span>
+                                </div>
+                                <div class="info-row" id="progressRow">
+                                    <label>Progress:</label>
+                                    <div class="progress-bar-small">
+                                        <div id="videoDetailProgress" class="progress-fill-small"></div>
+                                    </div>
+                                </div>
+                                
+                                <div class="video-actions">
+                                    <button class="btn btn-primary" id="viewDetectionsBtn">
+                                        <i class="fas fa-exclamation-triangle"></i> View Detections
+                                    </button>
+                                    <button class="btn btn-secondary" id="downloadVideoBtn">
+                                        <i class="fas fa-download"></i> Download
+                                    </button>
+                                    <button class="btn btn-danger" id="deleteVideoBtn">
+                                        <i class="fas fa-trash"></i> Delete
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Surveillance Page -->
+        <section class="page-section" id="surveillance-page">
+            <h1>Surveillance Center</h1>
+            <p>Monitor live feeds and upload videos for analysis.</p>
+
+            <!-- Surveillance Options -->
+            <div class="surveillance-wrapper">
+                <div class="surveillance-options">
+                    <div class="surveillance-card">
+                        <div class="surveillance-icon">
+                            <i class="fas fa-camera"></i>
+                        </div>
+                        <h3>Live Monitoring</h3>
+                        <p>Start real-time surveillance using your device's camera</p>
+                        <div class="video-preview" id="livePreview">
+                            <video id="cameraPreview" autoplay playsinline controls></video>
+                            <div id="cameraFeedContainer">
+                                <i class="fas fa-video"></i>
+                                <span>Camera Feed</span>
+                            </div>
+                            <div id="streamingProgressBar" class="streaming-progress-bar">
+                                <div class="progress-bar">
+                                    <div class="progress-fill"></div>
+                                </div>
+                                <div class="progress-text">Streaming: <span id="streamProgressText">0%</span></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="centered-button">
+                        <button class="btn btn-primary" id="startLiveBtn">Start Live Monitoring</button>
+                    </div>
+
+                    <div class="surveillance-card">
+                        <div class="surveillance-icon">
+                            <i class="fas fa-upload"></i>
+                        </div>
+                        <h3>Upload Video</h3>
+                        <p>Upload recorded videos from device to detect suspicious activities</p>
+                        <div class="video-preview" id="uploadPreview">
+                            <video id="uploadedVideoPreview" controls>
+                                Your browser does not support the video tag.
+                            </video>
+                            <div id="videoPreviewContainer">
+                                <i class="fas fa-file-video"></i>
+                                <span>No video selected</span>
+                            </div>
+                            <div id="uploadProgressBar" class="upload-progress-bar">
+                                <div class="progress-bar">
+                                    <div class="progress-fill"></div>
+                                </div>
+                                <div class="progress-text">Upload: <span id="uploadProgressText">0%</span></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="file-upload-controls">
+                        <input type="file" id="videoUpload" accept="video/*">
+                        <div class="file-upload-buttons">
+                            <button class="btn btn-secondary" id="chooseFileBtn">
+                                <i class="fas fa-folder-open"></i> Choose File
+                            </button>
+                            <button class="btn btn-primary" id="uploadVideoBtn" disabled>
+                                <i class="fas fa-upload"></i> Upload Video
+                            </button>
+                        </div>
+                    </div>
+                    <p class="warning-text">
+                        Supported Formats: All | Max Size: 50 MB
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Detection Page -->
+        <section class="page-section" id="detection-page">
+            <h1>Detection Results</h1>
+            <p>Review detected anomalies from your surveillance sessions.</p>
+
+            <!-- Statistics Dashboard -->
+            <div class="detection-statistics" id="detectionStats">
+                <div class="stat-card">
+                    <i class="fas fa-exclamation-circle"></i>
+                    <div class="stat-info">
+                        <h3 id="totalDetections">0</h3>
+                        <p>Total Detections</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-check-circle success-icon"></i>
+                    <div class="stat-info">
+                        <h3 id="trueDetections">0</h3>
+                        <p>True Detections</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-comment"></i>
+                    <div class="stat-info">
+                        <h3 id="feedbackCount">0</h3>
+                        <p>Feedback</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-chart-line"></i>
+                    <div class="stat-info">
+                        <h3 id="avgConfidence">0%</h3>
+                        <p>Avg. Confidence</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Detection Results -->
+            <div class="detection-results" id="detectionResults">
+                <div class="clear-all-container">
+                    <button class="clear-all-btn" id="clearAllDetections" disabled>Loading...</button>
+                </div>
+                <p class="loading-message">Loading detections...</p>
+            </div>
+        </section>
+
+        <!-- Help Page -->
+        <section class="page-section" id="help-page">
+            <h1>Help & Support</h1>
+            <p>Find answers to common questions about using IVSS.</p>
+
+            <div class="faq-section">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>What is IVSS and how does it work?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>IVSS (Intelligent Video Surveillance System) is an AI-powered security system that
+                            automatically detects unusual activities in video footage. It uses deep learning algorithms
+                            to analyze video frames and identify anomalies like violence, theft, or suspicious behavior
+                            in real-time or from uploaded videos.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>How accurate is the anomaly detection?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>IVSS achieves high accuracy through training on large datasets of normal and abnormal
+                            activities. The system continuously improves its detection capabilities and allows users to
+                            mark false alarms, which helps refine the AI model over time.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>What file formats are supported for upload?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Supported Formats: All | Max Size: 50 MB</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>How does live monitoring function?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Live surveillance uses your device's camera to continuously monitor the environment. The AI
+                            analyzes the video feed in real-time and immediately alerts you when it detects suspicious
+                            activities, capturing relevant frames for review.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>How can I provide feedback on detections?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>You can provide feedback on detections using the feedback buttons. This
+                            feedback helps improve the AI model's accuracy over time.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-icons">
+                <a href="mailto:fadich.work@gmail.com">
+                    <i class="fas fa-envelope"></i>
+                </a>
+                <a href="https://github.com/fadich-pk/IVSS-Project" target="_blank">
+                    <i class="fab fa-github"></i>
+                </a>
+            </div>
+            <div class="footer-copyright">
+                <p>&copy; 2025 IVSS - Intelligent Video Surveillance System. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Login Modal -->
+    <audio id="notificationSound" preload="auto">
+        <source src="/static/sounds/notification.mp3" type="audio/mpeg">
+    </audio>
+    <!-- Fullscreen Image Modal -->
+    <div id="fullscreenModal" class="fullscreen-modal">
+        <span class="close-fullscreen">&times;</span>
+        <div class="fullscreen-modal-content">
+            <img class="fullscreen-image" id="fullscreenImage" src="" alt="Fullscreen detection">
+        </div>
+    </div>
+    
+    <!-- Scripts -->
+    <script src="/static/scripts/common.js?v=1.0"></script>
+    <script src="/static/scripts/home.js?v=1.0"></script>
+    <script src="/static/scripts/library.js?v=1.0"></script>
+    <script src="/static/scripts/surveillance.js?v=1.0"></script>
+    <script src="/static/scripts/detection.js?v=1.0"></script>
+    <script src="/static/scripts/help.js?v=1.0"></script>
+    <script src="/static/ivss_api.js?v=1.0"></script>
+</body>
+
+</html>

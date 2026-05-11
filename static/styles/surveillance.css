@@ -1,0 +1,429 @@
+/* Surveillance Page Specific Styles */
+
+/* Detection overlay for real-time annotations */
+#detection-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+    z-index: 10;
+    display: none;
+}
+
+/* Surveillance Page */
+.surveillance-wrapper {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.surveillance-options {
+    display: flex;
+    flex-direction: column; /* Changed to vertical layout as requested */
+    gap: 30px; /* Keep original gap */
+    margin-top: 40px;
+    width: 100%; /* Changed to 100% width as requested */
+}
+
+.surveillance-card {
+    background-color: var(--card-bg);
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    padding: 30px;
+    text-align: center;
+    border: 1px solid var(--border-color);
+    flex: 1; /* Allow cards to grow and shrink equally for side-by-side layout */
+    transition: box-shadow 0.3s ease, border-color 0.3s ease;
+    /* Uses global card-hover-effect class for hover effect */
+}
+
+.surveillance-card:hover {
+    border-color: var(--primary-color);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12), 0 0 0 2px rgba(30, 64, 175, 0.3);
+}
+
+.surveillance-icon {
+    font-size: 3rem;
+    color: var(--primary-color);
+}
+
+.video-preview {
+    width: 100%;
+    height: 250px;
+    background-color: var(--light-color);
+    border-radius: var(--border-radius);
+    margin: 20px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: var(--secondary-color);
+    overflow: hidden;
+    position: relative;
+}
+
+.video-preview video {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    background-color: #000;
+}
+
+.streaming-progress-bar {
+    width: 90%;
+    margin-top: 10px;
+}
+
+.streaming-progress-bar .progress-bar {
+    height: 8px;
+    background: var(--border-color);
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.streaming-progress-bar .progress-fill {
+    height: 100%;
+    background: var(--primary-color);
+    width: 0%;
+    transition: width 0.3s ease;
+}
+
+.live-stream-container {
+    background: var(--card-bg);
+    border-radius: var(--border-radius);
+    padding: 30px;
+    margin-top: 40px;
+    border: 1px solid var(--border-color);
+    display: none;
+}
+
+.stream-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.stream-status {
+    color: var(--secondary-color);
+    font-weight: 500;
+}
+
+.stream-status.connecting {
+    color: #ffc107; /* Warning color for connecting */
+}
+
+.stream-status.connected {
+    color: #28a745; /* Success color for connected */
+}
+
+.stream-status.error {
+    color: #dc3545; /* Danger color for error */
+}
+
+.video-display {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+#liveVideo,
+#liveCanvas {
+    width: 100%;
+    max-width: 800px;
+    border-radius: 8px;
+    box-shadow: var(--box-shadow);
+}
+
+#liveCanvas {
+    display: none;
+}
+
+.detection-alerts {
+    background: rgba(220, 53, 69, 0.1);
+    border-radius: var(--border-radius);
+    padding: 15px;
+    border: 1px solid var(--danger-color);
+    margin-top: 15px;
+    min-height: 50px;
+}
+
+/* File Upload Controls */
+.file-upload-controls {
+    display: flex;
+    gap: 10px;
+}
+
+.file-upload-buttons {
+    text-align: center;
+    width: 100%;
+}
+
+.centered-button {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    text-align: center !important;
+    width: 100% !important;
+}
+
+.centered-button .btn {
+    /* Ensure the button uses the global CSS styles */
+    display: inline-block !important;
+    padding: 12px 24px !important;
+    border-radius: var(--border-radius) !important;
+    font-weight: 500 !important;
+    text-align: center !important;
+    cursor: pointer !important;
+    transition: var(--transition) !important;
+    border: none !important;
+    font-family: inherit !important;
+    font-size: inherit !important;
+    /* Explicitly set width to auto to prevent stretching */
+    width: auto !important;
+}
+
+/* Red color for stop live monitoring button */
+#startLiveBtn.btn-stop-live,
+#startLiveBtn.btn-stop-live:hover {
+    background-color: var(--danger-color) !important;
+    color: white !important;
+    border-color: var(--danger-color) !important;
+}
+
+/* Surveillance Buttons Outside Cards */
+.surveillance-buttons {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.surveillance-buttons .btn {
+    margin: 0 10px;
+}
+
+.file-upload-controls {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+#videoUpload {
+    display: none;
+}
+
+#cameraPreview,
+#uploadedVideoPreview {
+    width: 100%;
+    max-height: 200px;
+    border-radius: 8px;
+    display: none;
+}
+
+#cameraFeedContainer,
+#videoPreviewContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 200px;
+}
+
+.streaming-progress-bar,
+.upload-progress-bar {
+    display: none;
+    margin-top: 10px;
+    width: 90%;
+}
+
+.streaming-progress-bar .progress-text,
+.upload-progress-bar .progress-text {
+    text-align: center;
+    font-size: 0.8rem;
+    margin-top: 5px;
+    color: var(--secondary-color);
+}
+
+.warning-text {
+    font-size: 0.8rem;
+    color: var(--secondary-color);
+    text-align: center;
+}
+
+.fas.fa-video,
+.fas.fa-file-video {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.surveillance-card h3 {
+    margin-bottom: 10px;
+    color: var(--text-color);
+}
+
+.surveillance-card p {
+    color: var(--secondary-color);
+    margin-bottom: 20px;
+}
+
+/* Metrics Grid */
+.metrics-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin: 30px 0;
+}
+
+.metric-card {
+    background: var(--card-bg);
+    border: var(--card-border);
+    border-radius: var(--border-radius);
+    padding: 25px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    box-shadow: var(--box-shadow);
+    transition: transform 0.2s, box-shadow 0.2s, border-color 0.3s ease;
+    border: 1px solid var(--border-color);
+}
+
+.metric-card:hover {
+    border-color: var(--primary-color);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12), 0 0 0 2px rgba(30, 64, 175, 0.3);
+}
+
+.metric-icon {
+    font-size: 3rem;
+    color: var(--primary-color);
+    width: 80px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(30, 64, 175, 0.1);
+    border-radius: 50%;
+}
+
+.metric-info h3 {
+    font-size: 2.5rem;
+    margin: 0;
+    color: var(--text-color);
+}
+
+.metric-info p {
+    margin: 5px 0;
+    color: var(--text-color);
+    font-weight: 500;
+}
+
+.metric-info small {
+    color: var(--secondary-color);
+    font-size: 0.85rem;
+}
+
+/* Dashboard Section */
+.dashboard-section {
+    background: var(--card-bg);
+    border: var(--card-border);
+    border-radius: var(--border-radius);
+    padding: 25px;
+    margin: 20px 0;
+    box-shadow: var(--box-shadow);
+}
+
+.dashboard-section h2 {
+    margin-bottom: 20px;
+    color: var(--text-color);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.detection-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.stat-box {
+    text-align: center;
+    padding: 20px;
+    background: var(--light-color);
+    border-radius: var(--border-radius);
+}
+
+.stat-box h3 {
+    font-size: 2rem;
+    margin: 0 0 10px 0;
+    color: var(--primary-color);
+}
+
+.stat-box p {
+    margin: 0;
+    color: var(--secondary-color);
+}
+
+.recent-activity-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.activity-column h3 {
+    margin-bottom: 15px;
+    color: var(--text-color);
+    font-size: 1.1rem;
+}
+
+.activity-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.activity-item {
+    background: var(--light-color);
+    padding: 12px;
+    border-radius: var(--border-radius);
+    border-left: 3px solid var(--primary-color);
+}
+
+.activity-item .title {
+    font-weight: 500;
+    color: var(--text-color);
+    margin-bottom: 5px;
+}
+
+.activity-item .meta {
+    font-size: 0.85rem;
+    color: var(--secondary-color);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .surveillance-options {
+        flex-direction: column; /* Stack on mobile for better usability */
+        gap: 30px; /* Reduce gap on mobile */
+        max-width: 100%;
+    }
+    
+    .file-upload-buttons {
+        flex-direction: column;
+        width: 100%;
+    }
+    
+    .metrics-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .detection-stats-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .surveillance-card {
+        min-width: unset;
+        max-width: 100%;
+    }
+}
