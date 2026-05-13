@@ -125,7 +125,9 @@ python test_yolo_final.py
 ### Data Requirements
 - **Avenue Dataset**: For normal activity training (registration required)
 - **UCSD Anomaly Dataset**: For pedestrian anomaly detection
-- Both datasets are used to train the Spatial Autoencoder for anomaly detection
+- **SCVD Dataset**: For voilence anomaly detection
+- **Aboda Dataset**: For suspicious activity anomaly detection
+- All 4 datasets are used to train the Spatial Autoencoder for anomaly detection
 
 ## Project Structure
 ```
@@ -146,10 +148,10 @@ IVSS-Project/
 ## Machine Learning Models
 
 ### Spatial Autoencoder
-- Enhanced to perform dual tasks: anomaly detection and 9-class activity classification
+- Enhanced to perform dual tasks: anomaly detection and 4-class activity classification
 - Detects anomalies through reconstruction error and classifies specific activity types
 - Uses Avenue and UCSD datasets for training both reconstruction and classification
-- Outputs specific activity types: Normal Activity, Violence/Fighting, Theft/Stealing, Abandoned Object, Trespassing, Suspicious Loitering, Aggressive Movement, Crowd Panic, Vandalism/Destruction
+- Outputs specific activity types: Normal Activity, Violence/Fighting, Abandoned Object, Suspicious Loitering.
 
 ### YOLOv8
 - Pre-trained on COCO dataset
